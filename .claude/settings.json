@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze *)",
+      "Bash(sips --formats)",
+      "Bash(qlmanage -t -s 1024 -o /Users/nanneboyinasrujanyadav/Desktop/mybucket/assets/icon/ /Users/nanneboyinasrujanyadav/Desktop/mybucket/mybucket.svg)",
+      "Bash(sips -g pixelHeight -g pixelWidth /Users/nanneboyinasrujanyadav/Desktop/mybucket/assets/icon/mybucket.svg.png)",
+      "Bash(sips -g pixelHeight -g pixelWidth -g hasAlpha /Users/nanneboyinasrujanyadav/Desktop/mybucket/assets/icon/mybucket.png)",
+      "Bash(dart run *)",
+      "Bash(flutter build *)",
+      "Bash(find ~/.pub-cache/hosted -type d -name \"alarm-5.*\" 2>/dev/null | head -3)",
+      "Read(//Users/nanneboyinasrujanyadav/.pub-cache/hosted/**)"
+    ]
+  }
+}

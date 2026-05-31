@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android Auto Backup rules for Forge.
+
+  What gets backed up to the user's Google Drive (~every 24 h while charging
+  and idle):
+    - Hive boxes: tasks, occurrences, alarms, journal entries (text only),
+      settings. All live under app_flutter/.
+    - SharedPreferences: home-widget snapshot, alarm package storage.
+
+  What is EXCLUDED:
+    - app_flutter/journal_audio/ — voice recordings can grow past the 25 MB
+      Auto Backup cap. If they're included and the cap is hit, the WHOLE
+      backup is silently skipped, defeating the point. They need a separate
+      manual export later.
+    - Hive lock files (.lock) — transient, no value, can cause corruption
+      if restored mid-write.
+-->
+<full-backup-content>
+    <include domain="root" path="app_flutter" />
+    <exclude domain="root" path="app_flutter/journal_audio" />
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+</full-backup-content>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/life_widget_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/widget_background"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ─── HEADER ──────────────────────────────────────── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/life_widget_lived"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#F3F5FA"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:includeFontPadding="false"
+                    android:text="0" />
+
+                <TextView
+                    android:id="@+id/life_widget_lived_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="#9AA3B2"
+                    android:textStyle="bold"
+                    android:textSize="9sp"
+                    android:letterSpacing="0.18"
+                    android:text="WEEKS LIVED" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="end">
+
+                <TextView
+                    android:id="@+id/life_widget_remaining"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#B7A4FF"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:includeFontPadding="false"
+                    android:text="0" />
+
+                <TextView
+                    android:id="@+id/life_widget_remaining_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="#9AA3B2"
+                    android:textStyle="bold"
+                    android:textSize="9sp"
+                    android:letterSpacing="0.18"
+                    android:text="AHEAD" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ─── DIVIDER ─────────────────────────────────────── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="#1AFFFFFF" />
+
+        <!-- ─── LIFE GRID IMAGE ─────────────────────────────── -->
+        <ImageView
+            android:id="@+id/life_widget_grid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:contentDescription="@null" />
+
+        <!-- ─── EMPTY STATE (shown when no birth date set) ───── -->
+        <TextView
+            android:id="@+id/life_widget_empty"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="#9AA3B2"
+            android:textSize="12.5sp"
+            android:textStyle="bold"
+            android:text="Open Forge — set your birth date"
+            android:visibility="gone" />
+
+        <!-- ─── CAPTION ─────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/life_widget_caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:textColor="#5B6271"
+            android:textStyle="bold"
+            android:textSize="9sp"
+            android:letterSpacing="0.18"
+            android:text="MEMENTO MORI" />
+    </LinearLayout>
+</FrameLayout>

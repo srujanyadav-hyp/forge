@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Today\'s confidence and next 3 tasks.</string>
+    <string name="life_widget_description">Your life in weeks. Memento mori.</string>
+</resources>
